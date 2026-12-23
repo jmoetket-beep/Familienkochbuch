@@ -1,0 +1,11 @@
+# Nur die App selbst ist öffentlich. Rezeptfotos, Sicherungen und die Geschenkseite bleiben auf dem PC.
+*
+!.gitignore
+!index.html
+!style.css
+!app.js
+!rezepte.js
+!sw.js
+!manifest.webmanifest
+!icon-192.png
+!icon-512.png
